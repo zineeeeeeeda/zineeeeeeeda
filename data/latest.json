@@ -1,21 +1,21 @@
 {
-  "generated_at_utc": "2026-12-01T07:02:19.491526+00:00",
-  "stress": 76.3,
-  "flow_stress": 66.7,
-  "buffer_stress": 72.3,
-  "regime": "TIGHT LIQUIDITY",
+  "generated_at_utc": "2026-12-02T04:41:34.835508+00:00",
+  "stress": 73.2,
+  "flow_stress": 60.0,
+  "buffer_stress": 69.0,
+  "regime": "RISK-OFF BIAS",
   "metrics": {
     "US10Y": {
-      "value": 4.94,
+      "value": 4.93,
       "unit": "%",
-      "asof": "2026-11-27",
-      "stress": 91.6
+      "asof": "2026-11-30",
+      "stress": 91.0
     },
     "DXY": {
-      "value": 104.40599822998047,
+      "value": 104.71499633789062,
       "unit": "",
       "asof": "2026-12-01",
-      "stress": 87.1
+      "stress": 87.3
     },
     "TGA": {
       "value": 902.038,
@@ -24,28 +24,28 @@
       "stress": 74.3
     },
     "ON_RRP": {
-      "value": 0.242,
+      "value": 0.57,
       "unit": "$B",
-      "asof": "2026-11-30",
-      "stress": 93.8
+      "asof": "2026-12-01",
+      "stress": 82.7
     },
     "SOFR": {
-      "value": 3.98,
+      "value": 4.03,
       "unit": "%",
-      "asof": "2026-11-27",
-      "stress": 51.6
+      "asof": "2026-11-30",
+      "stress": 52.9
     },
     "STABLECOIN": {
-      "value": 279.76379549289004,
+      "value": 280.62554896882,
       "unit": "$B",
-      "asof": "2026-12-01",
-      "stress": 61.8
+      "asof": "2026-12-02",
+      "stress": 61.1
     },
     "BTC": {
-      "value": 60486.171875,
+      "value": 60077.0390625,
       "unit": "$",
-      "asof": "2026-12-01",
-      "stress": 97.9
+      "asof": "2026-12-02",
+      "stress": 98.2
     },
     "RESERVES": {
       "value": 2963.667,
@@ -55,14 +55,14 @@
     }
   },
   "scores": {
-    "US10Y": 91.6,
-    "DXY": 87.1,
+    "US10Y": 91.0,
+    "DXY": 87.3,
     "TGA": 74.3,
-    "RRP_FLOW": 54.3,
-    "RRP_BUFFER": 93.8,
-    "SOFR": 51.6,
-    "STABLECOIN": 61.8,
-    "BTC": 97.9,
+    "RRP_FLOW": 34.1,
+    "RRP_BUFFER": 82.7,
+    "SOFR": 52.9,
+    "STABLECOIN": 61.1,
+    "BTC": 98.2,
     "RESERVES": 71.4
   },
   "weights": {
