@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-04T06:05:45.253335+00:00",
-  "stress": 81.7,
+  "generated_at_utc": "2026-12-04T15:03:33.939752+00:00",
+  "stress": 81.3,
   "flow_stress": 83.2,
-  "buffer_stress": 71.6,
+  "buffer_stress": 70.5,
   "regime": "TIGHT LIQUIDITY",
   "metrics": {
     "US10Y": {
@@ -12,10 +12,10 @@
       "stress": 95.2
     },
     "DXY": {
-      "value": 105.11599731445312,
+      "value": 104.86100006103516,
       "unit": "",
       "asof": "2026-12-04",
-      "stress": 87.7
+      "stress": 87.5
     },
     "TGA": {
       "value": 962.7,
@@ -30,19 +30,19 @@
       "stress": 73.5
     },
     "SOFR": {
-      "value": 3.99,
+      "value": 3.93,
       "unit": "%",
-      "asof": "2026-12-02",
-      "stress": 51.7
+      "asof": "2026-12-03",
+      "stress": 48.3
     },
     "STABLECOIN": {
-      "value": 279.45665124264,
+      "value": 279.47806237126,
       "unit": "$B",
       "asof": "2026-12-04",
       "stress": 62.2
     },
     "BTC": {
-      "value": 51657.51953125,
+      "value": 51562.0,
       "unit": "$",
       "asof": "2026-12-04",
       "stress": 99.9
@@ -56,11 +56,11 @@
   },
   "scores": {
     "US10Y": 95.2,
-    "DXY": 87.7,
+    "DXY": 87.5,
     "TGA": 94.3,
     "RRP_FLOW": 65.9,
     "RRP_BUFFER": 73.5,
-    "SOFR": 51.7,
+    "SOFR": 48.3,
     "STABLECOIN": 62.2,
     "BTC": 99.9,
     "RESERVES": 89.5
