@@ -1,21 +1,21 @@
 {
-  "generated_at_utc": "2026-12-19T08:14:11.373609+00:00",
-  "stress": 73.1,
-  "flow_stress": 59.1,
-  "buffer_stress": 67.6,
+  "generated_at_utc": "2026-12-22T01:37:15.678384+00:00",
+  "stress": 73.6,
+  "flow_stress": 57.6,
+  "buffer_stress": 70.6,
   "regime": "RISK-OFF BIAS",
   "metrics": {
     "US10Y": {
-      "value": 4.99,
+      "value": 4.98,
       "unit": "%",
-      "asof": "2026-12-17",
-      "stress": 92.4
+      "asof": "2026-12-18",
+      "stress": 92.0
     },
     "DXY": {
-      "value": 106.29000091552734,
+      "value": 106.21199798583984,
       "unit": "",
-      "asof": "2026-12-18",
-      "stress": 89.9
+      "asof": "2026-12-21",
+      "stress": 90.2
     },
     "TGA": {
       "value": 849.676,
@@ -24,28 +24,28 @@
       "stress": 59.0
     },
     "ON_RRP": {
-      "value": 0.468,
+      "value": 0.296,
       "unit": "$B",
-      "asof": "2026-12-18",
-      "stress": 83.4
+      "asof": "2026-12-21",
+      "stress": 91.3
     },
     "SOFR": {
-      "value": 4.17,
+      "value": 4.18,
       "unit": "%",
-      "asof": "2026-12-17",
-      "stress": 58.5
+      "asof": "2026-12-18",
+      "stress": 59.5
     },
     "STABLECOIN": {
-      "value": 278.74998179421004,
+      "value": 278.89822763538,
       "unit": "$B",
-      "asof": "2026-12-19",
-      "stress": 64.2
+      "asof": "2026-12-22",
+      "stress": 64.4
     },
     "BTC": {
-      "value": 47277.69921875,
+      "value": 44778.75,
       "unit": "$",
-      "asof": "2026-12-19",
-      "stress": 98.5
+      "asof": "2026-12-22",
+      "stress": 99.3
     },
     "RESERVES": {
       "value": 2995.713,
@@ -55,14 +55,14 @@
     }
   },
   "scores": {
-    "US10Y": 92.4,
-    "DXY": 89.9,
+    "US10Y": 92.0,
+    "DXY": 90.2,
     "TGA": 59.0,
-    "RRP_FLOW": 57.3,
-    "RRP_BUFFER": 83.4,
-    "SOFR": 58.5,
-    "STABLECOIN": 64.2,
-    "BTC": 98.5,
+    "RRP_FLOW": 52.9,
+    "RRP_BUFFER": 91.3,
+    "SOFR": 59.5,
+    "STABLECOIN": 64.4,
+    "BTC": 99.3,
     "RESERVES": 61.0
   },
   "weights": {
