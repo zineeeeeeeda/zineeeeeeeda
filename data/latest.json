@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-24T23:36:15.714325+00:00",
+  "generated_at_utc": "2026-12-25T06:28:10.392437+00:00",
   "stress": 73.5,
   "flow_stress": 62.0,
   "buffer_stress": 65.0,
@@ -12,7 +12,7 @@
       "stress": 94.0
     },
     "DXY": {
-      "value": 106.06400299072266,
+      "value": 106.05999755859375,
       "unit": "",
       "asof": "2026-12-24",
       "stress": 89.9
@@ -36,15 +36,15 @@
       "stress": 60.3
     },
     "STABLECOIN": {
-      "value": 278.26701767820003,
+      "value": 278.79233964244,
       "unit": "$B",
-      "asof": "2026-12-24",
-      "stress": 65.0
+      "asof": "2026-12-25",
+      "stress": 64.6
     },
     "BTC": {
-      "value": 49224.5390625,
+      "value": 49737.25,
       "unit": "$",
-      "asof": "2026-12-24",
+      "asof": "2026-12-25",
       "stress": 97.3
     },
     "RESERVES": {
@@ -61,7 +61,7 @@
     "RRP_FLOW": 65.9,
     "RRP_BUFFER": 73.7,
     "SOFR": 60.3,
-    "STABLECOIN": 65.0,
+    "STABLECOIN": 64.6,
     "BTC": 97.3,
     "RESERVES": 61.0
   },
