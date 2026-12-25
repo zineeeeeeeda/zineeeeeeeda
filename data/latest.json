@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-25T14:54:06.446649+00:00",
+  "generated_at_utc": "2026-12-25T20:39:45.263179+00:00",
   "stress": 73.5,
   "flow_stress": 62.0,
   "buffer_stress": 65.0,
@@ -36,13 +36,13 @@
       "stress": 60.3
     },
     "STABLECOIN": {
-      "value": 278.79809499399,
+      "value": 278.82066851076,
       "unit": "$B",
       "asof": "2026-12-25",
       "stress": 64.6
     },
     "BTC": {
-      "value": 49514.87109375,
+      "value": 49349.80859375,
       "unit": "$",
       "asof": "2026-12-25",
       "stress": 97.1
