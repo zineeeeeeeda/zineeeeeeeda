@@ -1,33 +1,33 @@
 {
-  "generated_at_utc": "2026-12-31T16:31:36.523502+00:00",
-  "stress": 77.9,
-  "flow_stress": 68.5,
-  "buffer_stress": 72.6,
+  "generated_at_utc": "2026-12-31T22:42:59.640689+00:00",
+  "stress": 75.6,
+  "flow_stress": 75.8,
+  "buffer_stress": 56.0,
   "regime": "TIGHT LIQUIDITY",
   "metrics": {
     "US10Y": {
-      "value": 5.07,
+      "value": 5.06,
       "unit": "%",
-      "asof": "2026-12-29",
-      "stress": 95.0
+      "asof": "2026-12-30",
+      "stress": 94.4
     },
     "DXY": {
-      "value": 107.28199768066406,
+      "value": 107.4489974975586,
       "unit": "",
       "asof": "2026-12-31",
-      "stress": 93.7
+      "stress": 94.2
     },
     "TGA": {
-      "value": 900.374,
-      "unit": "$B",
-      "asof": "2026-12-23",
-      "stress": 72.4
-    },
-    "ON_RRP": {
-      "value": 0.6,
+      "value": 899.43,
       "unit": "$B",
       "asof": "2026-12-30",
-      "stress": 79.6
+      "stress": 71.4
+    },
+    "ON_RRP": {
+      "value": 22.276,
+      "unit": "$B",
+      "asof": "2026-12-31",
+      "stress": 36.3
     },
     "SOFR": {
       "value": 4.2,
@@ -36,34 +36,34 @@
       "stress": 61.1
     },
     "STABLECOIN": {
-      "value": 278.61149635165003,
+      "value": 278.60019551012,
       "unit": "$B",
       "asof": "2026-12-31",
       "stress": 65.5
     },
     "BTC": {
-      "value": 49206.1796875,
+      "value": 49535.62890625,
       "unit": "$",
       "asof": "2026-12-31",
-      "stress": 96.9
+      "stress": 96.6
     },
     "RESERVES": {
-      "value": 2950.373,
+      "value": 2962.022,
       "unit": "$B",
-      "asof": "2026-12-23",
-      "stress": 77.1
+      "asof": "2026-12-30",
+      "stress": 70.5
     }
   },
   "scores": {
-    "US10Y": 95.0,
-    "DXY": 93.7,
-    "TGA": 72.4,
-    "RRP_FLOW": 56.1,
-    "RRP_BUFFER": 79.6,
+    "US10Y": 94.4,
+    "DXY": 94.2,
+    "TGA": 71.4,
+    "RRP_FLOW": 85.4,
+    "RRP_BUFFER": 36.3,
     "SOFR": 61.1,
     "STABLECOIN": 65.5,
-    "BTC": 96.9,
-    "RESERVES": 77.1
+    "BTC": 96.6,
+    "RESERVES": 70.5
   },
   "weights": {
     "US10Y": 0.18,
